@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matriz 2x2 - Cursor + Postman</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      max-width: 1000px;
+      margin: auto;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 20px;
+      vertical-align: top;
+    }
+
+    th {
+      background: #222;
+      color: white;
+      text-align: center;
+    }
+
+    .impact {
+      font-weight: bold;
+      width: 180px;
+      background: #fafafa;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .good {
+      color: green;
+    }
+
+    .neutral {
+      color: #999;
+    }
+
+    .bad {
+      color: red;
+    }
+
+    .big {
+      color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Matriz 2x2 — Cursor + Postman</h1>
+
+  <table>
+    <tr>
+      <th></th>
+      <th>Alto impacto</th>
+      <th>Bajo impacto</th>
+    </tr>
+
+    <tr>
+      <td class="impact">Bajo esfuerzo</td>
+
+      <td>
+        <ul>
+          <li class="good">✅ Probar endpoints en Postman</li>
+          <li class="good">✅ Validar requests con Zod</li>
+          <li class="good">✅ Guardar collections</li>
+          <li class="good">✅ Logs claros de errores</li>
+        </ul>
+      </td>
+
+      <td>
+        <ul>
+          <li class="neutral">⚪ Cambiar tema del editor</li>
+          <li class="neutral">⚪ Reordenar archivos sin motivo</li>
+          <li class="neutral">⚪ Renombrar cosas constantemente</li>
+          <li class="neutral">⚪ Ajustes cosméticos mínimos</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="impact">Alto esfuerzo</td>
+
+      <td>
+        <ul>
+          <li class="big">🚀 Crear API completa</li>
+          <li class="big">🚀 Middleware de auth</li>
+          <li class="big">🚀 Arquitectura backend limpia</li>
+          <li class="big">🚀 Testing real endpoints</li>
+        </ul>
+      </td>
+
+      <td>
+        <ul>
+          <li class="bad">❌ Refactor gigante innecesario</li>
+          <li class="bad">❌ Optimizar antes de medir</li>
+          <li class="bad">❌ Cambiar de stack seguido</li>
+          <li class="bad">❌ Pasar horas en microdetalles</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
